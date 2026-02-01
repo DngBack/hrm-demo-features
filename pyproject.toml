@@ -1,0 +1,20 @@
+[project]
+name = "hrm-demo-features"
+version = "0.1.0"
+description = "CV extraction demo app using LLM and Streamlit"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "streamlit>=1.31.0",
+    "litellm>=1.30.0",
+    "pydantic>=2.5.0",
+    "python-dotenv>=1.0.0",
+    "pypdf>=4.0.0",
+    "python-docx>=1.1.0",
+    "pandas>=2.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
